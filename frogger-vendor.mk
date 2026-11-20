@@ -1398,6 +1398,7 @@ PRODUCT_PACKAGES += \
     libmmrtpencoder \
     libntf \
     libqcc \
+    libprotobuf-cpp-full-6.33.5 \
     libqcc_file_agent_sys \
     libqccdme \
     libqccfileservice \
