@@ -25002,6 +25002,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libprotobuf-cpp-full-6.33.5.so",
             ],
             shared_libs: [
+                "libcxx_shim",
                 "libz",
                 "liblog",
                 "libc++",
