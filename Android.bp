@@ -24462,6 +24462,7 @@ cc_prebuilt_library_shared {
                 "libmediandk",
                 "libnativewindow",
                 "libdmabufheap",
+                "libdmabufheap_shim",
                 "lib-imsvtutils",
                 "libandroid",
                 "libhidlbase",
