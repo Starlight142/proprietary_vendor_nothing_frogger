@@ -24462,6 +24462,7 @@ cc_prebuilt_library_shared {
                 "lib-imsvideocodec",
                 "libmediandk",
                 "libnativewindow",
+                "libion",
                 "libdmabufheap",
                 "lib-imsvtutils",
                 "libandroid",
@@ -24534,34 +24535,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libdiag_system",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libSurfaceUtil_jni",
-    owner: "nothing",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libSurfaceUtil_jni.so",
-            ],
-            shared_libs: [
-                "libbinder",
-                "libgui",
-                "libnativehelper",
-                "libutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -24784,6 +24757,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libimscamera_jni",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libimscamera_jni.so",
+            ],
+            shared_libs: [
+                "libnativehelper",
+                "libcutils",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libimsmedia_jni",
     owner: "nothing",
     strip: {
@@ -24952,7 +24953,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libprotobuf-cpp-full-6.33.5",
+    name: "libprotobuf-cpp-full-b41",
     owner: "nothing",
     strip: {
         none: true,
@@ -24960,10 +24961,9 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/system_ext/lib64/libprotobuf-cpp-full-6.33.5.so",
+                "proprietary/system_ext/lib64/libprotobuf-cpp-full-b41.so",
             ],
             shared_libs: [
-                "libcxx_shim",
                 "libz",
                 "liblog",
                 "libc++",
@@ -25927,7 +25927,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/vendor.qti.hardware.qccsyshal@1.2-halimpl.so",
             ],
             shared_libs: [
-                "libprotobuf-cpp-full-6.33.5",
+                "libprotobuf-cpp-full-b41",
                 "libcutils",
                 "liblog",
                 "libhidlbase",
@@ -30233,10 +30233,10 @@ cc_prebuilt_binary {
 }
 
 install_symlink {
-    name: "system_ext_priv-app_ims_lib_arm64_libSurfaceUtil_jni_so",
+    name: "system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so",
     system_ext_specific: true,
-    installed_location: "priv-app/ims/lib/arm64/libSurfaceUtil_jni.so",
-    symlink_target: "/system_ext/lib64/libSurfaceUtil_jni.so",
+    installed_location: "priv-app/ims/lib/arm64/libimscamera_jni.so",
+    symlink_target: "/system_ext/lib64/libimscamera_jni.so",
 }
 
 install_symlink {

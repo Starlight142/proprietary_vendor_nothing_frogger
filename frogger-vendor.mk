@@ -1387,7 +1387,6 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
-    libSurfaceUtil_jni \
     libdiag_system \
     libdiagatbparser_system \
     libdpmctmgr \
@@ -1395,13 +1394,14 @@ PRODUCT_PACKAGES += \
     libdpmframework \
     libdpmtcm \
     libencoderjpeg_jni \
+    libimscamera_jni \
     libimsmedia_jni \
     libmmosal \
     libmmparser_lite \
     libmmrtpdecoder \
     libmmrtpencoder \
     libntf \
-    libprotobuf-cpp-full-6.33.5 \
+    libprotobuf-cpp-full-b41 \
     libqcc \
     libqcc_file_agent_sys \
     libqccdme \
@@ -1652,7 +1652,7 @@ PRODUCT_PACKAGES += \
     wfdservice64
 
 PRODUCT_PACKAGES += \
-    system_ext_priv-app_ims_lib_arm64_libSurfaceUtil_jni_so \
+    system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
     system_ext_priv-app_qcrilmsgtunnel_lib_arm64_libntf_so \
     system_ext_priv-app_WfdService_lib_arm64_libwfdnative_so \
