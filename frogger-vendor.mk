@@ -1461,6 +1461,7 @@ PRODUCT_PACKAGES += \
     HotwordEnrollmentXGoogleHEXAGON_WIDEBAND \
     HotwordEnrollmentYGoogleHEXAGON_WIDEBAND \
     QCC \
+    QtiTelephonyService \
     QtiTelephony \
     WfdService \
     dpmserviceapp \
